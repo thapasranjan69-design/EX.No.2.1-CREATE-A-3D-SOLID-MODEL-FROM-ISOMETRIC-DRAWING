@@ -78,7 +78,7 @@ reference drawing, and darken the final object lines.
 ## OUTPUT
 <img width="706" height="665" alt="image" src="https://github.com/user-attachments/assets/c2b2eeb1-92a4-4368-aabd-2acb0cf5eb73" />
 <img width="1132" height="1600" alt="image" src="https://github.com/user-attachments/assets/83da931e-09df-4e9e-a21b-6c5bfb22d7fb" />
-
+ 
 
 
 ## RESULT: 
